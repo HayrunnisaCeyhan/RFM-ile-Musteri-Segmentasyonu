@@ -1,0 +1,12 @@
+# Jupyter & Python önbellek/ortam dosyaları
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# İşletim sistemi & geçici dosyalar
+.DS_Store
+Thumbs.db
+~$*
